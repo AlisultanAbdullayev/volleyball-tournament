@@ -18,7 +18,7 @@ Ranking: points (or wins first, FIVB style) → wins → set ratio → rally-poi
 Until `firebase-config.js` has a config, the site runs in demo mode (simulated sign-in, data stays in the browser).
 
 1. Create a project at https://console.firebase.google.com (Analytics not needed).
-2. Add a **Web app**, copy its `firebaseConfig` object into `firebase-config.js` as `window.FIREBASE_CONFIG = {...}`.
+2. Add a **Web app**, then save `window.FIREBASE_CONFIG = {...}` (its `firebaseConfig`) as the repository secret `FIREBASE_CONFIG_JS`. The deploy workflow writes it into the published site; it is never committed. Restrict the API key in Google Cloud to this site and to the Auth + Firestore APIs.
 3. **Authentication → Sign-in method → Google → Enable.**
 4. **Authentication → Settings → Authorized domains → add `alisultanabdullayev.github.io`.**
 5. **Firestore Database → Create database** (production mode), then paste `firestore.rules` into the **Rules** tab and publish.
