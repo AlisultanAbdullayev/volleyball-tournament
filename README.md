@@ -1,6 +1,8 @@
 # Podacha · Подача
 
-Volleyball tournament site (Russian / English): sign in with Google, create tournaments, run a seeded draw, drag and drop teams between groups, enter set-by-set scores and get live standings.
+Volleyball tournament site (Russian / English): sign in with Google, create tournaments, run a seeded draw, drag and drop teams between groups, enter set-by-set scores, get live standings, then play a knockout playoff (auto bracket from standings with crossed pairs, editable pairings, byes, final, 3rd place match, podium).
+
+Formats: groups + playoff, groups only, or playoff only.
 
 **Live site:** https://alisultanabdullayev.github.io/volleyball-tournament/
 
